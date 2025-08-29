@@ -1,0 +1,19 @@
+{
+  "todos": [
+    {
+      "text": "Eating",
+      "completed": false,
+      "id": 2
+    },
+    {
+      "text": "water",
+      "completed": false,
+      "id": 3
+    },
+    {
+      "text": "dancing",
+      "completed": false,
+      "id": 4
+    }
+  ]
+}
